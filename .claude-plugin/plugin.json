@@ -1,0 +1,19 @@
+{
+  "name": "noob-skill",
+  "version": "0.1.0",
+  "description": "Turns Claude Code into a patient, premium AI-app builder for people who have never coded. Ship your first secure, good-looking AI app one step at a time.",
+  "author": { "name": "Jacob Hurvitz" },
+  "homepage": "https://github.com/Jumpsy/noob-skill",
+  "license": "MIT",
+  "keywords": ["beginner", "no-code", "ai-app", "design", "security", "skill"],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|NotebookEdit|WebFetch|WebSearch",
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/explain-permission.sh" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+/* Noob Skill — premium starter tokens.
+   Light = :root, Dark = [data-theme="dark"]. Use var(--cta) etc. in your CSS/Tailwind. */
+:root {
+  --bg: #FAFAF7;        /* page background (off-white) */
+  --surface: #FFFFFF;   /* cards / panels */
+  --text: #16161A;      /* primary text (charcoal) */
+  --muted: #52525B;     /* secondary text */
+  --border: #E5E5E0;    /* hairline borders */
+  --accent: #FF2D78;    /* brand energy (electric pink) */
+  --accent-2: #7C3AED;  /* AI / intelligence (deep purple) */
+  --cta: #FF2D78;       /* the ONE call-to-action color */
+  --success: #10B981;   /* success only */
+  --gold: #D4AF37;      /* elite/premium moments only */
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+[data-theme="dark"] {
+  --bg: #0A0A0B;        /* near-black */
+  --surface: #16161A;   /* charcoal cards */
+  --text: #FAFAF7;      /* off-white text */
+  --muted: #A1A1AA;     /* soft gray */
+  --border: #26262B;
+  --accent: #FF2D78;
+  --accent-2: #7C3AED;
+  --cta: #FF2D78;
+  --success: #10B981;
+  --gold: #D4AF37;
+  --shadow: 0 0 24px rgba(124, 58, 237, 0.15); /* glow, not heavy shadow */
+}

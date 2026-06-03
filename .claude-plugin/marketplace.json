@@ -1,0 +1,15 @@
+{
+  "name": "noob-skill",
+  "owner": { "name": "Jacob Hurvitz" },
+  "metadata": {
+    "description": "Noob Skill — build your first secure, premium AI app even if you can't code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "noob-skill",
+      "source": "./",
+      "description": "Turns Claude Code into a patient, premium AI-app builder for total beginners."
+    }
+  ]
+}
