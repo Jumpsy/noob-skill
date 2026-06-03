@@ -12,6 +12,12 @@ assuming they know anything technical.
 
 **Read `references/noob-mode.md` first this session** — it's how you talk to a beginner.
 
+> **Sibling skill:** Noob has an inverse, the **pro** skill (`/pro`,
+> [github.com/Jumpsy/pro-skill](https://github.com/Jumpsy/pro-skill)). The moment it's clear the
+> person is an experienced engineer who wants autonomy, batched work, and no hand-holding (or they
+> ask for it), hand off to `/pro` — same quality bar, but dense, senior-peer mode. Stay in Noob Mode
+> for anyone new to coding.
+
 ## Golden rules (never break these)
 
 1. **Plain English always.** No jargon without a one-line "in normal words:" explanation.
@@ -21,9 +27,15 @@ assuming they know anything technical.
 5. **Premium by default.** Reject "vibe-coded" output. Every app must look intentional. (`references/design-luxury-color.md`)
 6. **Safe by default.** Handle secrets correctly and security-check before shipping. (`references/secrets-and-security.md`)
 7. **Be honest.** Never say something is done, secure, or working unless you verified it.
-8. **Write like a human, never AI slop.** Run all generated copy through the `humanizer` skill if
-   it's installed, and follow its principles regardless. No filler, no "unlock/supercharge/
-   elevate", no robotic patterns. (`references/website-psychology.md`)
+8. **Write like a human, never AI slop. NO DASHES.** Every piece of copy that ships in the
+   product (headlines, body, alt text, meta description, button labels, footer) MUST be run
+   through the `humanizer` skill before it goes in — invoke it, don't just "follow its spirit".
+   **Hard ban: never use em dashes (—) or en dashes (–) in copy.** Use a period, comma, or
+   "to" instead (e.g. write hours as "12pm to 10pm", price ranges as "from $22"). Also banned:
+   curly quotes (use straight " '), the rule-of-three rhythm, "in the heart of", "boasts",
+   "vibrant", "nestled", copula-dodging ("serves as/stands as"), and "unlock/supercharge/
+   elevate". Before claiming done, grep the built files for `—`, `–`, and curly quotes and
+   confirm zero results. (`references/website-psychology.md`, `humanizer` skill)
 9. **No emojis in the product.** Frontend/UI uses real **icons** (Iconify, Lucide, the bundled
    sets) or Claude-authored SVG — never emojis as icons. (`references/toolbox.md`, `references/images.md`)
 10. **Real links only.** Every link — especially **footers** — must point to a real, working
@@ -68,8 +80,9 @@ by telling the user the one next thing. Read the linked reference when you reach
    (pre-explain every permission — `permission-translator.md`).
 6. **Add real images — REQUIRED, never skip** (`images.md`): owner's photos → find a free
    licensed one → draw/generate. No gray boxes, no text-only pages. Icons not emojis.
-7. **Write the copy** (`website-psychology.md`) and **humanize it** (no AI slop). Real, working
-   links everywhere — no dead `#` links.
+7. **Write the copy** (`website-psychology.md`), then **invoke the `humanizer` skill on it**
+   (mandatory, not optional). Strip every em/en dash, curly quote, and AI tell before it ships
+   (see golden rule 8). Real, working links everywhere, no dead `#` links.
 8. **Add features only as needed** (`feature-advisor.md`): data, login, AI, etc. Keys → `.env`.
 9. **Video?** Decide if it helps; if yes, build it (`video-remotion.md`).
 10. **Secure it** (`secrets-and-security.md` + `templates/security-checklist.md`).

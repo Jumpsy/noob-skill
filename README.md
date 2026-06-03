@@ -51,5 +51,10 @@ Some open-source icon sets and libraries are vendored under `skills/noob/extras/
 licenses kept — see [`skills/noob/extras/SOURCES.md`](skills/noob/extras/SOURCES.md). Live sources
 (the 21st.dev Magic MCP, the Iconify API, npm) are preferred where possible.
 
+## Sibling skill: Pro
+When you've outgrown the hand-holding, there's an inverse skill for experienced engineers:
+[**pro-skill**](https://github.com/Jumpsy/pro-skill) (`/pro`) — same quality bar, but dense,
+autonomous, senior-peer mode. Noob teaches you to ship; Pro assumes you already can.
+
 ## License
 MIT — see [LICENSE](LICENSE). Built by Jacob Hurvitz.

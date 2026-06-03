@@ -11,6 +11,9 @@ the user the checklist result in plain words.
 - [ ] **Dark mode feels expensive; light mode feels clean** (if both exist).
 - [ ] **Polished states.** Loading, empty, error, hover all handled — no janky skeletons.
 - [ ] **Copy is specific + human**, not vague buzzwords or AI slop. (ran the `humanizer` skill)
+- [ ] **No dashes, no AI tells.** `grep` the built files for em dashes (—), en dashes (–), and
+      curly quotes (“ ” ‘ ’) and confirm ZERO results. Hours/price ranges use "to" or "from",
+      never a dash. (golden rule 8)
 - [ ] **Icons, not emojis** anywhere in the UI. (`images.md`, `toolbox.md`)
 - [ ] **All links work** — every footer/nav link goes to a real page; no `href="#"`/dead links.
 - [ ] **Real images present** — no gray placeholder boxes; images optimized (WebP) with alt text.
