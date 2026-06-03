@@ -2,6 +2,9 @@
 
 A beginner has **only Claude** — no paid image AI, no keys. You still make real images, two ways:
 
+> **Real first:** if this is a real business, use the owner's OWN photos/logo before generating
+> anything (`business-assets.md`). Generate only to fill gaps.
+
 ## A) Claude-authored SVG / CSS / canvas art — always available, instant, no network
 Write the image directly as code. Best for **logos, icons, illustrations, hero graphics,
 backgrounds, patterns, gradients, charts, badges, empty-states, favicons, og images**. Crisp at

@@ -17,6 +17,8 @@ up. Always route key/secret handling through `secrets-and-security.md`.
 | "connect Gmail / Stripe / Slack / Drive / Notion" | an **MCP** (a plug to that service) | add the service's MCP (see below) | usually a key/login |
 | "put AI inside the app / a chatbot / summarize" | an **LLM API** (the AI brain) | Anthropic API (Claude) | yes → `.env` |
 | "make / generate images" | Claude **SVG/CSS art** (UI/brand) + a **free keyless generator** (Pollinations/FLUX) for photos | `references/images.md`, `recipes/add-free-ai-images.md` | no |
+| "it's a real business (has Instagram/TikTok/Google/photos)" | gather their **own** real assets | `references/business-assets.md` | no |
+| "make a promo / launch / walkthrough video" | decide if needed, then **Remotion** | `references/video-remotion.md` | no |
 | "remove a photo background" | an **image tool API** | Remove.bg | yes → `.env` |
 
 ## Adding an MCP (plain words: "give the AI a plug to a service")

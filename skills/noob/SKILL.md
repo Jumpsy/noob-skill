@@ -60,6 +60,8 @@ Then **say the plan back in plain English** and get a "yes" before building anyt
 |---|---|
 | planning what to build / where to start | `references/build-coach.md` |
 | building a site for a niche/client, or "research competitors / what are others doing" | `references/niche-research.md` |
+| building for a real business that may have an Instagram/TikTok/Google listing/photos | `references/business-assets.md` |
+| might need a promo / launch / walkthrough video | `references/video-remotion.md` |
 | needs to store data, log in, go online, connect a service, add AI, or get images | `references/feature-advisor.md` |
 | anything about colors, looks, "make it nice/premium" | `references/design-luxury-color.md` |
 | deciding what words/sections go on the page | `references/website-psychology.md` |

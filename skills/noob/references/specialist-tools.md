@@ -11,7 +11,7 @@ anything to continue. Keep this invisible: the user sees a better result, not th
 | Security check before shipping | a security-review skill | run `secrets-and-security.md` + `templates/security-checklist.md` yourself |
 | Make the SEO good | an SEO skill | use the SEO output from `niche-research.md` / `website-psychology.md` |
 | Premium UI components | the 21st.dev Magic MCP | hand-build with shadcn + `toolbox.md` |
-| Make a marketing video | a video/remotion skill | write the script with `marketing-hooks.md` |
+| Make a marketing/promo video | a `remotion` / `remotion-best-practices` / walkthrough-video skill | follow `video-remotion.md` (install + render Remotion yourself) |
 | Test that it works | a testing skill | run it and click through it yourself |
 | Make copy sound human (no AI slop) | the `humanizer` skill | follow `website-psychology.md` "write like a human" |
 | Generate images / art | an image-generator / canvas-design skill | hand-write SVG/CSS art (`images.md`) |
