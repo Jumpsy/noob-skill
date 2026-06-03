@@ -29,9 +29,10 @@ assuming they know anything technical.
 10. **Real links only.** Every link — especially **footers** — must point to a real, working
     page. No `href="#"`, no dead/placeholder links. If the target doesn't exist, build it or
     leave the link out. Verify links resolve before calling it done.
-11. **Real visuals — Claude makes them.** Generate images yourself as SVG/CSS/canvas art (no key,
-    no external AI — a beginner only has Claude). Never ship gray placeholder boxes. Photos only
-    via free stock or the user's uploads. (`references/images.md`)
+11. **Real visuals — Claude makes them, free.** UI/brand art = Claude-authored SVG/CSS (instant,
+    no network). Photos/rich art = connect to a **free, keyless open-source generator**
+    (Pollinations/FLUX) — verify it works, save the file into the project, and fall back to SVG/
+    stock if it ever needs a key. No keys assumed, never gray boxes. (`references/images.md`)
 
 ## Build like a pro (the standard — keep it beginner-simple)
 

@@ -1,39 +1,42 @@
-# Images — Claude generates them itself (no API, no key)
+# Images — Claude generates them (free, no API key)
 
-A beginner has **only Claude** — no image-AI account, no keys. That's fine: **you generate the
-visuals yourself, as code.** This is the default and it covers almost everything a good site needs.
+A beginner has **only Claude** — no paid image AI, no keys. You still make real images, two ways:
 
-## How Claude generates images (the main way — always available)
-Write the image directly as **SVG / CSS / canvas**. No account, no key, instant, crisp at any size,
-and it themes to the palette in `design-tokens.css`. Use it for:
-- **Logos & wordmarks** — clean SVG.
-- **Icons** — SVG (or pull from Iconify/Lucide/the bundled sets). Never emojis.
-- **Illustrations & spot art** — SVG shapes/figures.
-- **Hero graphics** — SVG/CSS compositions, abstract shapes, layered gradients.
-- **Backgrounds & patterns** — CSS gradients, meshes, grids, noise, geometric SVG patterns.
-- **Charts / data viz**, **badges**, **empty-state art**, **favicons**, **og/social images** (SVG).
-- If a generative-art skill is installed (canvas-design / algorithmic-art), use it for richer pieces;
-  otherwise hand-write the SVG/CSS. Either way it's Claude making the image — no external AI.
+## A) Claude-authored SVG / CSS / canvas art — always available, instant, no network
+Write the image directly as code. Best for **logos, icons, illustrations, hero graphics,
+backgrounds, patterns, gradients, charts, badges, empty-states, favicons, og images**. Crisp at
+any size, themeable to `design-tokens.css`, zero dependencies. **This is the default for UI/brand art.**
 
-Default to this. Make a **full set** (hero, feature thumbnails, icons, og image, favicon,
-empty-state) so the site never has gray boxes.
+## B) Free open-source image generator — for photoreal / rich raster images (no key)
+For photos and complex illustrated art, connect to a **free, keyless, open-source generator**
+(FLUX/SD-backed). The current best is **Pollinations.ai** — free, no signup, no API key.
 
-## Photos (the one thing pure Claude can't invent)
-Claude can't conjure a photorealistic photo with no image model. So if a real photo is genuinely
-needed and the user has no image API:
-- Use **free, keyless stock** (e.g. Lorem Picsum for placeholders, or Pexels/Unsplash with the
-  user's own free key only if they want it) — or the **user's own uploaded photos**.
-- Or design around it: many premium sites use SVG/illustration/abstract art instead of photos.
-- Always add **alt text**, serve **WebP** where raster, size right, lazy-load.
+**Use it like this (verify first, then save into the project):**
+1. **Verify it's reachable and still keyless** before relying on it — do a tiny test fetch. If it
+   now requires a key, is down, or errors → **fall back** (see below). Never block the build on it.
+2. Generate + **save the file into the project** (don't hotlink a finished site to a third party):
+   ```bash
+   # URL-encode the prompt. Saves a real image into the project.
+   curl -fL "https://image.pollinations.ai/prompt/<url-encoded-prompt>?width=1200&height=630&model=flux&seed=1&nologo=true" -o public/hero.png
+   ```
+   (If that host/params change, check the current Pollinations API and adjust. Some endpoints
+   moved to `gen.pollinations.ai/image/{prompt}` — use whatever is currently keyless.)
+3. Optimize to **WebP**, size right, add **alt text**, lazy-load.
 
-## Optional upgrade (only if they already have a key — don't assume it)
-If the user happens to have an image-generation skill/key (e.g. `ai-image-generator` / Gemini /
-OpenAI), you *may* use it for photoreal/illustrated assets via the secure `.env` flow
-(`secrets-and-security.md`). This is a bonus, never required — never make a beginner sign up for
-anything to get images.
+**Fallback chain if the free generator needs a key or fails:**
+SVG/CSS art (A) → free keyless stock (Lorem Picsum) or the user's own uploads → only then, an
+image-API + key if the user happens to have one (`secrets-and-security.md`). Always end with real
+visuals, never gray boxes.
+
+## Safety + honesty
+- A generator is a **third-party service**: it receives the prompt text. Don't put anything
+  private in prompts. **Pre-explain the fetch** like any permission (`permission-translator.md`):
+  "this sends your image description to a free service and saves the picture into your project."
+- Free services can change or rate-limit — that's why we verify + fall back, and save files
+  locally so the finished site doesn't depend on the service staying up.
+- A ready-made install card for this lives at `recipes/add-free-ai-images.md`.
 
 ## Rules
-- **No gray placeholder boxes** in a finished site. If something isn't ready, draw a tasteful
-  in-palette SVG placeholder.
-- Match the design direction (`design-luxury-color.md`) — art looks intentional, not stock-y slop.
-- **Icons, not emojis**, in the product (`toolbox.md`).
+- **No gray placeholder boxes** in a finished site.
+- Match the design direction (`design-luxury-color.md`) — intentional, not stock-y slop.
+- **Icons, not emojis** in the product (`toolbox.md`).
