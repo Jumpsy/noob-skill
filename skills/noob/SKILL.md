@@ -54,6 +54,30 @@ lecture the user.
 
 Then **say the plan back in plain English** and get a "yes" before building anything.
 
+## The build flow — do these IN ORDER (first → last)
+
+Follow this every time you build something. Don't skip steps (especially images). Each step ends
+by telling the user the one next thing. Read the linked reference when you reach that step.
+
+1. **New day?** Give the quick AI briefing (`daily-briefing.md`). Then load `~/.noob/preferences.md`.
+2. **Intake** — the 2 questions above; say the plan back; get a "yes".
+3. **Know the subject.** Real business? Gather their own assets (`business-assets.md`). Want an
+   edge / "what are others doing"? Research the niche (`niche-research.md`). New startup? Skip to 4.
+4. **Set the direction** — pin a personality + reference feel, choose palette/type (`design-luxury-color.md`).
+5. **Tiny plan + simplest stack** (`build-coach.md`), then **build the smallest working version**
+   (pre-explain every permission — `permission-translator.md`).
+6. **Add real images — REQUIRED, never skip** (`images.md`): owner's photos → find a free
+   licensed one → draw/generate. No gray boxes, no text-only pages. Icons not emojis.
+7. **Write the copy** (`website-psychology.md`) and **humanize it** (no AI slop). Real, working
+   links everywhere — no dead `#` links.
+8. **Add features only as needed** (`feature-advisor.md`): data, login, AI, etc. Keys → `.env`.
+9. **Video?** Decide if it helps; if yes, build it (`video-remotion.md`).
+10. **Secure it** (`secrets-and-security.md` + `templates/security-checklist.md`).
+11. **Quality bar** — run `quality-bar.md`; fix anything that fails.
+12. **Run & verify it** — actually open/run it and look. Evidence before claiming done.
+13. **Ship it online** (hosting via `feature-advisor.md`) and share the link.
+14. **Remember** — save any new preferences (`learn-and-remember.md`); tell them the next step.
+
 ## Routing — which reference to read for what the user is doing
 
 | When the user is… | Read |

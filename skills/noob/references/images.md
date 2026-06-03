@@ -1,6 +1,11 @@
-# Images — Claude generates them (free, no API key)
+# Images — find or generate them (free, no API key)
 
-A beginner has **only Claude** — no paid image AI, no keys. You still make real images, two ways:
+**REQUIRED STEP — never skip.** A real site is never text-only or full of gray boxes. Every page
+you build gets real visuals before it's "done". If you didn't add images, you're not finished.
+A beginner has **only Claude** — no paid image AI, no keys. For a real business, use their own
+photos first (`business-assets.md`). Otherwise you make/get real images **three ways**:
+**(A)** draw it yourself as SVG/CSS, **(B)** find a free licensed photo, or **(C)** generate one free.
+Use real photos for real-world subjects (food, places, people); SVG for brand/UI/abstract art.
 
 > **Real first:** if this is a real business, use the owner's OWN photos/logo before generating
 > anything (`business-assets.md`). Generate only to fill gaps.
@@ -10,7 +15,21 @@ Write the image directly as code. Best for **logos, icons, illustrations, hero g
 backgrounds, patterns, gradients, charts, badges, empty-states, favicons, og images**. Crisp at
 any size, themeable to `design-tokens.css`, zero dependencies. **This is the default for UI/brand art.**
 
-## B) Free open-source image generator — for photoreal / rich raster images (no key)
+## B) FIND real images — free, licensed (no key)
+Often the best image already exists. **Search for real, free-to-use images** and pull them in:
+- `WebSearch` for the subject on **free/licensed sources**: Unsplash, Pexels, Pixabay, Openverse,
+  Wikimedia Commons, Lorem Picsum (placeholder photos). For a real business, FIRST use the
+  owner's own photos (`business-assets.md`).
+- **Only use freely-licensed / public-domain / stock images** (or the user's own). Don't grab
+  random copyrighted images off Google — that's the copying trap this skill avoids.
+- **Fetch and save into the project** (don't hotlink), then optimize to WebP, add alt text:
+  ```bash
+  mkdir -p public/img
+  curl -fL "<direct-image-url>" -o public/img/hero.jpg
+  ```
+- Keep attribution where the license needs it (e.g. some Wikimedia/CC images).
+
+## C) Generate with a free open-source image generator — for photoreal / rich raster images (no key)
 For photos and complex illustrated art, connect to a **free, keyless, open-source generator**
 (FLUX/SD-backed). The current best is **Pollinations.ai** — free, no signup, no API key.
 

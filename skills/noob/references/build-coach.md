@@ -8,6 +8,9 @@ Guide the beginner along this path. Do each stage *with* them, one step at a tim
    and explain it in a sentence.
 3. **Build the smallest version that works.** Get something on screen FAST (dopamine first).
 4. **Make it look premium.** → `design-luxury-color.md`, `toolbox.md` (components/icons).
+   - **Add real images now — don't skip (REQUIRED).** Every page gets real visuals: the
+     business's own photos, a found free-licensed image, or one you draw/generate. Never leave
+     gray boxes or a text-only page. → `references/images.md`
 5. **Add real features only when needed.** → `feature-advisor.md` detects when.
 6. **Secure it.** → `secrets-and-security.md`.
 7. **Ship it online.** → hosting in `feature-advisor.md`.
