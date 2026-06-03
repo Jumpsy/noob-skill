@@ -10,7 +10,10 @@ the user the checklist result in plain words.
 - [ ] **Real hierarchy + spacing.** Important things stand out; spacing is intentional, not uniform.
 - [ ] **Dark mode feels expensive; light mode feels clean** (if both exist).
 - [ ] **Polished states.** Loading, empty, error, hover all handled — no janky skeletons.
-- [ ] **Copy is specific**, not vague buzzwords. (`website-psychology.md`)
+- [ ] **Copy is specific + human**, not vague buzzwords or AI slop. (ran the `humanizer` skill)
+- [ ] **Icons, not emojis** anywhere in the UI. (`images.md`, `toolbox.md`)
+- [ ] **All links work** — every footer/nav link goes to a real page; no `href="#"`/dead links.
+- [ ] **Real images present** — no gray placeholder boxes; images optimized (WebP) with alt text.
 - [ ] **Security pass passed.** (`secrets-and-security.md` + `templates/security-checklist.md`)
 - [ ] **Nothing risky committed.** No secrets, no `.env` in git.
 - [ ] **Responsive.** Works on a phone-sized screen.

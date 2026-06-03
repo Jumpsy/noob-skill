@@ -13,6 +13,8 @@ anything to continue. Keep this invisible: the user sees a better result, not th
 | Premium UI components | the 21st.dev Magic MCP | hand-build with shadcn + `toolbox.md` |
 | Make a marketing video | a video/remotion skill | write the script with `marketing-hooks.md` |
 | Test that it works | a testing skill | run it and click through it yourself |
+| Make copy sound human (no AI slop) | the `humanizer` skill | follow `website-psychology.md` "write like a human" |
+| Generate images / art | an image-generator / canvas-design skill | hand-write SVG/CSS art (`images.md`) |
 
 ## Rules
 - **Optional, never required.** No specialist skill installed? Do it yourself — the references

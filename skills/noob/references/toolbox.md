@@ -18,6 +18,8 @@ Once connected, fetch components by describing them (e.g. "a pricing section wit
   - `simple-icons` — 3,400+ **brand logos** (CC0). Use to reference a brand; respect trademarks.
   - `feather` — 280+ simple line icons (MIT).
 - Pick ONE icon family per project for consistency. Don't mix five icon styles.
+- **Never use emojis as UI icons** in the product — always a real icon or Claude-authored SVG.
+  (Emojis are fine in chat with the user, just not in the built frontend.)
 
 ## Animations / effects
 - Keep motion **tasteful**: ease in/out, short durations, purposeful. No infinite spinny loops.

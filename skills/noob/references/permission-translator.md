@@ -8,6 +8,10 @@ Before: running a command (Bash), creating/changing a file (Write/Edit), install
 fetching the internet (WebFetch/WebSearch), or using a connected service (an MCP).
 
 ## What to post (BEFORE the action)
+Lead with a **≤5-word headline** of what it's trying to do, then the box:
+
+> **▸ <≤5-word summary>**  _(e.g. "Install Tailwind styling")_
+>
 > **You're about to say YES to:**
 > - **What it does:** _(one plain sentence)_
 > - **What it touches:** your computer / a file / the internet / a service
@@ -37,6 +41,10 @@ Max 4 bullets. No jargon. If a word is unavoidable, add "(in normal words: …)"
 > - **Can it be undone?** Yes — we can delete or change it anytime.
 >
 > 👉 Click **Accept**, or say "explain more".
+
+## Recipes / install cards
+When running a downloaded **Recipe** (`references/recipes.md`), use its ≤5-word headline as the
+`▸` line, keep the recipe's code visible to the user, then show this box before running.
 
 ## Backup layer
 A `PreToolUse` hook (`hooks/explain-permission.sh`) also prints a short auto-banner for risky

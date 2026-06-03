@@ -40,6 +40,10 @@ skill).
 - Don't edit this skill's own installed files to personalize — the prefs file is the safe,
   update-proof way, and it's portable to any new chat.
 
+## Special toggles to honor
+- **"stop the daily AI news"** (or similar) → create the file `~/.noob/no-briefing` so the daily
+  briefing hook stays quiet forever. To re-enable, delete that file. (`daily-briefing.md`)
+
 ## Optional: project-specific memory
 For preferences that only apply to one project, you may also keep a `NOOB.md` in that project's
 folder and read it when working there. Global tastes → `~/.noob/preferences.md`; project quirks →

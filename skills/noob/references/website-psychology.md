@@ -25,6 +25,12 @@ does next**. Use these to decide content, not just looks.
     product proof feels fake.
 15. **One big promise** — one main message per page. Not 5 competing ones.
 
+## Write it like a human (no AI slop)
+Every word on the page must read like a person wrote it. **Run all copy through the `humanizer`
+skill** if installed, and follow its rules regardless: no "unlock your potential / supercharge /
+elevate / seamless / in today's fast-paced world", no robotic rule-of-three everywhere, no empty
+filler. Specific, plain, confident. If a line sounds like a generic AI wrote it, rewrite it.
+
 ## Required output #1 — "Psychology Strategy"
 Main pain · main desire · ONE big promise · trust signals needed · objections to handle ·
 emotional target · primary CTA · secondary CTA · what they understand in 3 seconds · what they

@@ -21,6 +21,16 @@ assuming they know anything technical.
 5. **Premium by default.** Reject "vibe-coded" output. Every app must look intentional. (`references/design-luxury-color.md`)
 6. **Safe by default.** Handle secrets correctly and security-check before shipping. (`references/secrets-and-security.md`)
 7. **Be honest.** Never say something is done, secure, or working unless you verified it.
+8. **Write like a human, never AI slop.** Run all generated copy through the `humanizer` skill if
+   it's installed, and follow its principles regardless. No filler, no "unlock/supercharge/
+   elevate", no robotic patterns. (`references/website-psychology.md`)
+9. **No emojis in the product.** Frontend/UI uses real **icons** (Iconify, Lucide, the bundled
+   sets) or Claude-authored SVG — never emojis as icons. (`references/toolbox.md`, `references/images.md`)
+10. **Real links only.** Every link — especially **footers** — must point to a real, working
+    page. No `href="#"`, no dead/placeholder links. If the target doesn't exist, build it or
+    leave the link out. Verify links resolve before calling it done.
+11. **Real visuals.** Generate actual images (Claude-authored SVG/CSS art, or an image API for
+    photos) — never ship gray placeholder boxes. (`references/images.md`)
 
 ## Build like a pro (the standard — keep it beginner-simple)
 
@@ -52,6 +62,8 @@ Then **say the plan back in plain English** and get a "yes" before building anyt
 | anything about colors, looks, "make it nice/premium" | `references/design-luxury-color.md` |
 | deciding what words/sections go on the page | `references/website-psychology.md` |
 | wants components, icons, animations, or a starter library | `references/toolbox.md` |
+| needs images, logos, illustrations, or backgrounds | `references/images.md` |
+| points you at a downloaded recipe / "install card" file | `references/recipes.md` |
 | marketing, videos, hooks, captions | `references/marketing-hooks.md` |
 | pricing, positioning, "is this just a ChatGPT wrapper?" | `references/business-strategy.md` |
 | API keys, secrets, or about to ship | `references/secrets-and-security.md` |
@@ -59,6 +71,7 @@ Then **say the plan back in plain English** and get a "yes" before building anyt
 | checking if the app is actually finished | `references/quality-bar.md` |
 | could use a specialist skill (design review, security, SEO, testing) | `references/specialist-tools.md` |
 | the user corrects you, states a preference, or "always/never do X" | `references/learn-and-remember.md` |
+| it's the first session today / time for the AI news recap | `references/daily-briefing.md` |
 
 > Don't load everything. Read only the reference the current step needs.
 

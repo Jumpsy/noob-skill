@@ -41,6 +41,12 @@ vibe or a site they love if you don't have one — one quick question beats gene
 - **Polish the states:** loading (tasteful, not janky skeletons), empty, error, hover/active.
 - **No** random gradients. **No** default blue→purple gradient. **No** low-contrast text (meet
   WCAG AA).
+- **Icons, not emojis.** In the product, use real icon sets (Iconify, Lucide, the bundled
+  `simple-icons`/`feather`) or Claude-authored SVG. Never use emojis as UI icons. (`images.md`, `toolbox.md`)
+- **Real links only.** Every link — footers especially — goes to a real, working page. No
+  `href="#"` or placeholder links. If the target doesn't exist, build it or omit the link.
+- **Human copy.** All text reads like a person wrote it — run it through the `humanizer` skill;
+  no AI-slop phrasing. (`website-psychology.md`)
 
 ## Output format when giving design advice
 1. **Design Diagnosis** — what currently feels cheap/generic (be specific).
