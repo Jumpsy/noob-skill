@@ -3,7 +3,7 @@
 **Date:** 2026-06-02
 **Owner:** Jacob Hurvitz
 **Status:** Approved (brainstorming) → ready for implementation plan
-**Repo:** `noob-skill` (GitHub org to confirm: default `Jumpsy`, public)
+**Repo:** `noob-skill` → `github.com/Jumpsy/noob-skill` (public) — confirmed
 
 ---
 
@@ -175,6 +175,6 @@ Plus the always-on **permission pre-explainer** before any permission-triggering
 - No app is declared "done" without passing the security pass and quality bar.
 - The skill works with only Claude Code, and transparently uses MCPs/swarm if available.
 
-## 11. Open item to confirm with Jacob
+## 11. Confirmed decisions
 
-- GitHub account/org + public/private (assumed `Jumpsy`, public).
+- GitHub home: `github.com/Jumpsy/noob-skill`, public.
