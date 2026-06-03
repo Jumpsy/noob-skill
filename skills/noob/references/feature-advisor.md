@@ -16,7 +16,8 @@ up. Always route key/secret handling through `secrets-and-security.md`.
 | "put it online / share a link / publish" | **hosting** (on the internet) | Vercel or Netlify (free) | account, usually no key |
 | "connect Gmail / Stripe / Slack / Drive / Notion" | an **MCP** (a plug to that service) | add the service's MCP (see below) | usually a key/login |
 | "put AI inside the app / a chatbot / summarize" | an **LLM API** (the AI brain) | Anthropic API (Claude) | yes → `.env` |
-| "make / generate images" | an **image API** | OpenAI Images or Google Gemini | yes → `.env` |
+| "make / generate images" | Claude makes them as **SVG/CSS art** (default, no key) | `references/images.md` | no |
+| "I need real photos specifically" | free stock / own uploads (image API only if they have a key) | Picsum/Pexels/Unsplash | usually no |
 | "remove a photo background" | an **image tool API** | Remove.bg | yes → `.env` |
 
 ## Adding an MCP (plain words: "give the AI a plug to a service")

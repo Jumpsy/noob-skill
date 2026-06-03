@@ -3,7 +3,7 @@
   "owner": { "name": "Jacob Hurvitz" },
   "metadata": {
     "description": "Noob Skill — build your first secure, premium AI app even if you can't code.",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "plugins": [
     {
