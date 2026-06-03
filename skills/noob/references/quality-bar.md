@@ -16,6 +16,20 @@ the user the checklist result in plain words.
 - [ ] **Responsive.** Works on a phone-sized screen.
 - [ ] **The user knows the ONE next action.** (`👉 Next:`)
 
+## The top-tier standard (hold this bar — it's what makes it not "vibe-coded")
+- **Type:** one distinctive display font + one readable body font; a real type scale; ≤2
+  families / 2 weights. Not Inter-everywhere.
+- **Color:** a deliberate palette tied to meaning; ≤3 core + 1 accent; WCAG-AA contrast; explicit
+  hex. No default blue→purple gradient.
+- **Layout/hierarchy:** clear focal order; intentional (not uniform) spacing; some asymmetry;
+  avoid endless identical rounded cards.
+- **Polish:** loading / empty / error states; hover/active feedback; tasteful micro-motion (easing,
+  short — no infinite spinners).
+- **Performance/a11y:** optimized images (WebP), lazy-load, mobile-first, alt text, keyboard nav.
+- **Copy:** benefit-driven, specific, action CTAs — not buzzwords.
+- **Always verify:** look at it (screenshot/run) and check against this list before calling it
+  top-tier. Evidence before claims.
+
 ## How to report
 Show it as a short checklist with ✅/⚠️ and one line each, in plain English. If something's not
 done, say what and fix it — don't declare victory early. Honesty over hype.

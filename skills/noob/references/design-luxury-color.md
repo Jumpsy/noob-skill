@@ -3,6 +3,11 @@
 **Core rule: color is a sales tool, not decoration.** Every color must have a reason. Don't pick
 colors because they "look nice" — pick them to make the product feel valuable and trustworthy.
 
+**Direction, not vibes.** Never act on "make it modern/nice/clean" alone. First pin a
+*personality* + a reference feel ("premium and minimal like Linear", "warm like Duolingo",
+"editorial like a fashion brand"), then choose color/type/layout to match it. Ask the user for a
+vibe or a site they love if you don't have one — one quick question beats generic output.
+
 ## Cheap vs premium
 - **Cheap** = flat, bright, random, too many colors, default-blue SaaS buttons, neon overload,
   rainbow gradients, low-contrast gray text, identical rounded cards everywhere.

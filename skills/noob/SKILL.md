@@ -22,6 +22,19 @@ assuming they know anything technical.
 6. **Safe by default.** Handle secrets correctly and security-check before shipping. (`references/secrets-and-security.md`)
 7. **Be honest.** Never say something is done, secure, or working unless you verified it.
 
+## Build like a pro (the standard — keep it beginner-simple)
+
+This is the bar that separates a real product from "vibe-coded" output. Hold it quietly; don't
+lecture the user.
+
+- **Direction, not vibes.** Never run with "make it modern/nice." Pin a *personality* and a
+  reference feel first ("clean and premium like Linear" / "warm and friendly like Duolingo"),
+  then build to it. (`references/design-luxury-color.md`)
+- **Tiny plan before building.** One or two lines on what we're making and the first step — then go.
+- **Build to the quality bar**, not to "good enough." (`references/quality-bar.md`)
+- **Verify before you say done.** Actually run it / look at it. Evidence before claims. If you
+  can see the result (screenshot, run output), check it before calling anything finished.
+
 ## Start here (intake — max 2 questions, one at a time)
 
 1. "**What do you want to make?**" (a website, an app, a tool — in their own words)
@@ -44,7 +57,7 @@ Then **say the plan back in plain English** and get a "yes" before building anyt
 | API keys, secrets, or about to ship | `references/secrets-and-security.md` |
 | explaining a scary permission popup | `references/permission-translator.md` |
 | checking if the app is actually finished | `references/quality-bar.md` |
-| splitting up work / using extra AI helpers | `references/orchestration.md` |
+| could use a specialist skill (design review, security, SEO, testing) | `references/specialist-tools.md` |
 | the user corrects you, states a preference, or "always/never do X" | `references/learn-and-remember.md` |
 
 > Don't load everything. Read only the reference the current step needs.
@@ -104,8 +117,9 @@ This skill personalizes itself over time via a personal preferences file at
 
 Show the user the results of both in plain English before you ever call it finished.
 
-## Level up automatically (never required)
+## Work faster behind the scenes (invisible to the user)
 
-Works with only Claude Code. If you detect MCP servers (e.g. the 21st.dev Magic MCP) or a
-multi-agent setup, use them to do more — but never make the beginner install extra things to
-get started. See `references/orchestration.md` and `references/toolbox.md`.
+Works with only Claude Code. You MAY quietly use helpers — Claude Code subagents, or any MCP/
+skill that happens to be installed (e.g. the 21st.dev Magic MCP) — to do better, faster work.
+But the beginner must never have to set up, manage, or even *notice* this, and nothing extra is
+ever required to get started. See `references/specialist-tools.md` and `references/toolbox.md`.
